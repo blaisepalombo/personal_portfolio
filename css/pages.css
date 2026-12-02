@@ -699,18 +699,6 @@
   }
 }
 
-.cta-buttons {
-  display: flex;
-  flex-direction: column;
-  gap: 0.9rem;
-  width: 100%;
-  margin-top: 1rem;
-}
-
-.cta-buttons .btn {
-  width: 100%;
-}
-
 .contact-cta .section-label,
 .contact-cta h2,
 .contact-cta p {
@@ -773,5 +761,76 @@
 
   .experience-details {
     padding: 2rem;
+  }
+}
+
+/* =========================
+   SPACING + CTA BUTTONS
+========================= */
+.cta-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.cta-buttons .btn {
+  width: 100%;
+}
+
+/* One gap between stacked sections instead of two paddings added together. */
+.section-padding + .section-padding {
+  padding-top: 0;
+}
+
+.hero + .section-padding {
+  padding-top: 0;
+}
+
+.page-hero + .section-padding {
+  padding-top: 1rem;
+}
+
+.section-heading p {
+  max-width: 46rem;
+}
+
+@media (max-width: 699px) {
+  .section-padding {
+    padding: 3rem 0;
+  }
+
+  .hero {
+    padding-bottom: 3rem;
+  }
+
+  .page-hero {
+    padding: 3rem 0 1.5rem;
+  }
+
+  .experience-stats {
+    gap: 0.75rem;
+    padding: 1.25rem;
+  }
+
+  .experience-stats strong {
+    font-size: 1.3rem;
+  }
+
+  .experience-stats small {
+    font-size: 0.78rem;
+  }
+}
+
+@media (min-width: 700px) {
+  .cta-buttons {
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: auto;
+  }
+
+  .cta-buttons .btn {
+    width: auto;
   }
 }
