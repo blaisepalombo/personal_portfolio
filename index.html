@@ -6,7 +6,7 @@
   <title>Blaise Palombo | Portfolio</title>
   <meta
     name="description"
-    content="Portfolio of Blaise Palombo, a Web Development and Design student who builds mobile apps, full stack websites, and cloud systems."
+    content="Portfolio of Blaise Palombo, web developer intern at The Marriage List, who builds mobile apps, cloud systems, and hardware."
   />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
@@ -46,8 +46,9 @@
         </div>
 
         <p class="hero-text">
-          Web Development &amp; Design student at BYU Idaho and web developer intern
-          at The Marriage List, with projects in mobile, full stack, and cloud development.
+          Web developer intern at The Marriage List and Web Development &amp; Design
+          student at BYU Idaho. I build mobile apps, cloud systems, and the occasional
+          piece of hardware.
         </p>
 
         <div class="hero-buttons">
@@ -57,29 +58,78 @@
       </div>
     </section>
 
+    <section class="experience section-padding">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Experience</p>
+          <h2>Web Developer Intern at The Marriage List</h2>
+          <p>
+            The Marriage List helps married couples check the health of their relationship and
+            work through guided resources together. I ship features to its Expo app on iOS,
+            Android, and the web, on a team of ten contributors with code review.
+          </p>
+        </div>
+
+        <article class="experience-card">
+          <div class="experience-stats">
+            <span><strong>229</strong><small>commits merged</small></span>
+            <span><strong>42</strong><small>issues shipped</small></span>
+            <span><strong>Test first</strong><small>on every change</small></span>
+          </div>
+          <div class="experience-details">
+            <ul class="project-highlights">
+              <li>Built the Marriage Value section, from its introduction to thank-you notes that turn into Journal entries</li>
+              <li>Added Journal History search that handles typos and searches by date and mood</li>
+              <li>Fixed a series of Bootcamp bugs and wrote guided tours for new pages</li>
+            </ul>
+            <p class="tech-stack">React Native &middot; Expo &middot; TypeScript &middot; Jest &middot; AWS Amplify &middot; Lambda &middot; DynamoDB</p>
+            <div class="card-links">
+              <a href="projects.html#marriage-list-project">More about this work</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="featured-projects section-padding">
       <div class="container">
         <div class="section-heading">
           <p class="section-label">Featured Work</p>
           <h2>Selected Projects</h2>
           <p>
-            Selected mobile, web, and cloud work, including a marketplace app, an
-            automated resale analysis system, and database driven web applications.
+            Products I've designed and built on my own, from mobile apps to an
+            AI-driven cloud pipeline.
           </p>
         </div>
 
         <div class="project-grid">
           <article class="project-card" onclick="window.location.href='projects.html#buymour-project'">
             <div class="project-card-content">
-              <p class="project-tag">Mobile App &middot; Location + Marketplace</p>
+              <p class="project-tag">Mobile App &middot; Live</p>
               <h3>BuyMour</h3>
               <p>
-                BuyMour makes it easier to discover nearby garage sales and publish
-                complete listings from a phone.
+                Local garage, yard, and estate sales on one map. Hosts can describe a sale
+                in a sentence and Claude fills in the listing.
               </p>
-              <p class="tech-stack">Flutter &middot; Firebase &middot; Firestore &middot; Google Maps</p>
+              <p class="tech-stack">Flutter &middot; Firebase &middot; Google Maps &middot; Claude API</p>
               <div class="card-links">
-                <a href="https://buymour.com" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live Site</a>
+                <a href="https://app.buymour.com" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live App</a>
+                <a href="https://github.com/blaisepalombo/buymour" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" onclick="window.location.href='projects.html#pulltab-project'">
+            <div class="project-card-content">
+              <p class="project-tag">Mobile App &middot; Edge API</p>
+              <h3>Pull Tab</h3>
+              <p>
+                An energy drink tracker. Scan a can to log it, rate it, and work toward
+                collecting every drink in the US catalog.
+              </p>
+              <p class="tech-stack">Expo &middot; TypeScript &middot; Cloudflare Workers &middot; D1</p>
+              <div class="card-links">
+                <a href="https://github.com/blaisepalombo/pull-tab" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">GitHub</a>
               </div>
             </div>
           </article>
@@ -89,31 +139,14 @@
               <p class="project-tag">Cloud Automation &middot; AI + APIs</p>
               <h3>BagSpec Worker</h3>
               <p>
-                BagSpec automates the process of scanning eBay listings, evaluating
-                repair risk, comparing prices, and ranking resale opportunities.
+                Scans eBay listings, uses AI to estimate repair risk and cost, and ranks
+                the strongest resale opportunities.
               </p>
               <p class="tech-stack">Cloudflare Workers &middot; Workers AI &middot; D1 &middot; eBay API</p>
               <div class="card-links">
                 <a href="https://bagspec.com" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live Site</a>
                 <a href="https://github.com/blaisepalombo/bagspec-worker" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">GitHub</a>
               </div>
-            </div>
-          </article>
-
-          <article class="project-card" onclick="window.location.href='projects.html#car-project'">
-            <div class="project-card-content">
-              <p class="project-tag">Full Stack &middot; Backend Focus</p>
-              <h3>Vintage Car Restoration Hub</h3>
-              <p>
-                The restoration hub keeps customers, vehicles, and project records
-                organized through secure accounts and a PostgreSQL database.
-              </p>
-              <p class="tech-stack">Node.js &middot; Express &middot; PostgreSQL &middot; EJS &middot; Auth</p>
-              <div class="card-links">
-                <a href="https://cse340-final-project-2wjq.onrender.com/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Live Demo</a>
-                <a href="https://github.com/blaisepalombo/CSE340_FINAL_PROJECT" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">GitHub</a>
-              </div>
-              <p class="demo-note">The free Render demo may take about a minute to load.</p>
             </div>
           </article>
         </div>
@@ -124,11 +157,11 @@
       <div class="container about-preview-box">
         <div>
           <p class="section-label">About Me</p>
-          <h2>Experience across the full product</h2>
+          <h2>Front end to back end</h2>
           <p>
-            Current work includes a Web Development &amp; Design degree at BYU Idaho
-            and a web development internship at The Marriage List, with experience
-            spanning interfaces, APIs, databases, and cloud systems.
+            I work across the whole product: interfaces, APIs, databases, cloud
+            systems, and tests. I finish my Web Development &amp; Design degree at
+            BYU Idaho in December 2026.
           </p>
         </div>
 

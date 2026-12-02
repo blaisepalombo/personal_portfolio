@@ -6,7 +6,7 @@
   <title>Projects | Blaise Palombo</title>
   <meta
     name="description"
-    content="Projects by Blaise Palombo spanning mobile apps, cloud automation, full stack development, front end design, and UX research."
+    content="Projects by Blaise Palombo: The Marriage List internship, the BuyMour and Pull Tab mobile apps, the BagSpec AI pipeline, and the deskpec desk display."
   />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
@@ -38,8 +38,8 @@
         <p class="section-label">Portfolio</p>
         <h1>Projects</h1>
         <p>
-          These projects show how I approach different problems across mobile development,
-          cloud automation, full stack applications, and user experience design.
+          Professional work on a team codebase, plus products I've designed and built on my
+          own: two mobile apps, an AI-driven cloud pipeline, and a piece of hardware.
         </p>
       </div>
     </section>
@@ -47,43 +47,90 @@
     <section class="section-padding">
       <div class="container projects-stack">
 
-        <!-- BUYMOUR -->
-        <article class="project-showcase" id="buymour-project">
-          <div class="project-image project-visual buymour-visual" role="img" aria-label="BuyMour mobile app interface showing nearby garage sales">
-            <div class="phone-mockup">
-              <div class="phone-status"><span>9:41</span><span>&bull; &bull; &bull;</span></div>
-              <div class="phone-heading">
-                <span>Nearby sales</span>
-                <span class="filter-chip">Filter</span>
+        <!-- THE MARRIAGE LIST -->
+        <article class="project-showcase" id="marriage-list-project">
+          <div class="project-image project-visual stats-visual" role="img" aria-label="Summary of contributions to The Marriage List">
+            <div class="stats-panel">
+              <p class="stats-panel-label">My work at The Marriage List</p>
+              <div class="stats-panel-grid">
+                <span><strong>229</strong><small>commits merged</small></span>
+                <span><strong>42</strong><small>issues shipped</small></span>
+                <span><strong>10</strong><small>contributors</small></span>
+                <span><strong>Test first</strong><small>every change</small></span>
               </div>
-              <div class="sale-preview">
-                <span class="sale-thumb sale-thumb-coral">SALE</span>
-                <span><strong>Moving Sale</strong><small>0.8 mi &middot; Today</small><em>Furniture &middot; Tools</em></span>
-              </div>
-              <div class="sale-preview">
-                <span class="sale-thumb sale-thumb-green">SALE</span>
-                <span><strong>Huge Garage Sale</strong><small>1.6 mi &middot; Today</small><em>Tools &middot; Household</em></span>
-              </div>
-              <div class="phone-nav"><span>&#9636;<small>Sales</small></span><span>&#8982;<small>Map</small></span><span>+<small>Post</small></span></div>
+              <p class="stats-panel-foot">Sep 2026 &ndash; present</p>
             </div>
           </div>
 
           <div class="project-details">
-            <p class="project-tag">Mobile App &middot; Location + Marketplace</p>
+            <p class="project-tag">Internship &middot; Web Developer Intern</p>
+            <h2>The Marriage List</h2>
+            <p class="project-summary">
+              The Marriage List helps married couples check the health of their relationship and
+              work through guided resources together. I ship features to its Expo app on iOS,
+              Android, and the web as part of a team codebase with code review.
+            </p>
+            <p class="tech-stack">React Native &middot; Expo &middot; TypeScript &middot; Jest &middot; AWS Amplify &middot; Lambda &middot; DynamoDB</p>
+            <ul class="project-highlights">
+              <li>Built the Marriage Value section: an introduction, a contributions page, reflection questions, and thank-you notes that turn into Journal entries</li>
+              <li>Added Journal History search that handles typos and searches by date and mood</li>
+              <li>Fixed a series of bugs in the Bootcamp section and wrote guided tours for new pages</li>
+              <li>Write a failing test before every fix or feature, then open a pull request for review</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- BUYMOUR -->
+        <article class="project-showcase" id="buymour-project">
+          <div class="project-image project-visual phone-pair buymour-visual">
+            <img src="images/buymour-sales.jpg" alt="BuyMour list of upcoming garage, moving and yard sales with photos" loading="lazy" />
+            <img src="images/buymour-map.jpg" alt="BuyMour map of nearby sales" loading="lazy" />
+          </div>
+
+          <div class="project-details">
+            <p class="project-tag">Mobile App &middot; Live on Web, iPhone + Android</p>
             <h2>BuyMour</h2>
             <p class="project-summary">
-              BuyMour helps people discover nearby garage sales while giving sellers
-              a simple way to publish complete listings from their phones.
+              BuyMour puts local garage, yard, estate, and moving sales on one map, so shoppers
+              can plan a Saturday and hosts can post a sale in a few minutes.
             </p>
-            <p class="tech-stack">Flutter &middot; Dart &middot; Firebase Auth &middot; Firestore &middot; Cloud Storage &middot; Google Maps</p>
+            <p class="tech-stack">Flutter &middot; Dart &middot; Firebase &middot; Firestore &middot; Cloud Functions &middot; Google Maps &middot; Claude API</p>
             <ul class="project-highlights">
-              <li>Built list and map discovery for nearby sales happening soon</li>
-              <li>Created a guided five step listing flow with validation and review</li>
-              <li>Added multiple image uploads with cleanup for failed transactions</li>
-              <li>Secured seller listings with Firebase authentication and rules</li>
+              <li>Quick post: a host describes the sale in a sentence and Claude fills in the listing for review</li>
+              <li>Imports city garage sale permits every night, so the map has real sales before anyone posts</li>
+              <li>Built list, grid, and map browsing with filters for date, distance, sale type, and tags</li>
+              <li>Secured listings, photos, and reports with Firebase Auth, App Check, and tested security rules</li>
             </ul>
             <div class="project-links">
-              <a href="https://buymour.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Site</a>
+              <a href="https://app.buymour.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live App</a>
+              <a href="https://github.com/blaisepalombo/buymour" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PULL TAB -->
+        <article class="project-showcase" id="pulltab-project">
+          <div class="project-image project-visual phone-pair pulltab-visual">
+            <img src="images/pulltab-collection.jpg" alt="Pull Tab collection grid with drinks not yet found shown as outlines" loading="lazy" />
+            <img src="images/pulltab-drink.jpg" alt="Pull Tab drink page with a logged stamp, caffeine, sugar and rating" loading="lazy" />
+          </div>
+
+          <div class="project-details">
+            <p class="project-tag">Mobile App &middot; Edge API + Data Pipeline</p>
+            <h2>Pull Tab</h2>
+            <p class="project-summary">
+              Pull Tab is an energy drink tracker. Scan a can to log it, rate it, and work toward
+              collecting every drink in the US catalog.
+            </p>
+            <p class="tech-stack">Expo &middot; React Native &middot; TypeScript &middot; Cloudflare Workers &middot; Hono &middot; D1 + Drizzle &middot; R2</p>
+            <ul class="project-highlights">
+              <li>Scans barcodes with the camera, normalizes them to GTIN-14, and looks them up in the catalog</li>
+              <li>Built a pipeline that imports and cleans the drink catalog from Open Food Facts</li>
+              <li>Keeps the catalog on the phone, so logging works offline and syncs later</li>
+              <li>Recorded 40+ design and technical decisions as short written records</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/blaisepalombo/pull-tab" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
             </div>
           </div>
         </article>
@@ -115,134 +162,51 @@
           </div>
         </article>
 
-        <!-- CAR PROJECT -->
-        <article class="project-showcase" id="car-project">
-          <div class="project-image">
-            <img src="images/car-project.png" alt="Vintage Car Restoration Hub screenshot" />
+        <!-- DESKPEC -->
+        <article class="project-showcase" id="deskpec-project">
+          <div class="project-image project-screenshot">
+            <img src="images/deskpec-screens.jpg" alt="deskpec display screens: a clock with weather, a media player, and live Counter-Strike 2 stats" loading="lazy" />
           </div>
 
           <div class="project-details">
-            <p class="project-tag">Full Stack &middot; Backend Focus</p>
-            <h2>Vintage Car Showcase &amp; Restoration Hub</h2>
-
+            <p class="project-tag">Hardware &middot; Embedded + Desktop</p>
+            <h2>deskpec</h2>
             <p class="project-summary">
-              The restoration hub organizes customers, vehicles, and project records in
-              one place, backed by PostgreSQL and protected by account roles.
+              deskpec is a small desk display that shows the time, weather, and what's playing,
+              with live Counter-Strike 2 stats during a match.
             </p>
-
-            <p class="tech-stack">Node.js &middot; Express &middot; PostgreSQL &middot; EJS &middot; MVC &middot; Auth</p>
-
+            <p class="tech-stack">ESP32 &middot; C++ (Arduino) &middot; C# .NET 8 &middot; Wi-Fi + mDNS &middot; Autodesk Fusion</p>
             <ul class="project-highlights">
-              <li>Designed a relational database with connected entities and constraints</li>
-              <li>Implemented session authentication and permissions for each account role</li>
-              <li>Structured the application using MVC for scalability and organization</li>
-              <li>Built dynamic pages rendered on the server using EJS</li>
+              <li>Wrote firmware that receives the game's official live data over home Wi-Fi, with no app reading game memory</li>
+              <li>Built a Windows tray app that sends the current song, album art, and weather to the display</li>
+              <li>Added firmware updates over Wi-Fi and automatic device discovery on the network</li>
+              <li>Designed and 3D-printed the case in Autodesk Fusion</li>
             </ul>
-
             <div class="project-links">
-              <a href="https://cse340-final-project-2wjq.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Demo</a>
-              <a href="https://github.com/blaisepalombo/CSE340_FINAL_PROJECT" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-            </div>
-            <p class="demo-note">The free Render demo may take about a minute to load.</p>
-          </div>
-        </article>
-
-        <!-- BEVLOG PROJECT -->
-        <article class="project-showcase" id="bevlog-project">
-          <div class="project-image">
-            <img src="images/bevlog.png" alt="BevLog app screenshot" />
-          </div>
-
-          <div class="project-details">
-            <p class="project-tag">Full Stack &middot; API + Auth</p>
-            <h2>BevLog</h2>
-
-            <p class="project-summary">
-              BevLog gives users one place to rate drinks, save notes, and understand
-              their caffeine totals through a personal dashboard.
-            </p>
-
-            <p class="tech-stack">Node.js &middot; Express &middot; MongoDB &middot; Google OAuth &middot; REST API &middot; Render</p>
-
-            <ul class="project-highlights">
-              <li>Built protected routes and Google sign in for a personalized user experience</li>
-              <li>Created CRUD functionality for drink entries with validation and ownership checks</li>
-              <li>Stored user and drink data in MongoDB and surfaced stats in a custom dashboard</li>
-              <li>Documented the backend with Swagger and added tests for key routes</li>
-            </ul>
-
-            <div class="project-links">
-              <a href="https://project-2-80o0.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Demo</a>
-              <a href="https://github.com/blaisepalombo/Project_2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-            </div>
-            <p class="demo-note">The free Render demo may take about a minute to load.</p>
-          </div>
-        </article>
-
-        <!-- CLIMBING PROJECT -->
-        <article class="project-showcase" id="climbing-project">
-          <div class="project-image">
-            <img src="images/climbing-project.png" alt="Climbing Training Log screenshot" />
-          </div>
-
-          <div class="project-details">
-            <p class="project-tag">Frontend &middot; UI Focus</p>
-            <h2>Climbing Training Log</h2>
-
-            <p class="project-summary">
-              Designed for climbers, the training log provides a responsive way to
-              record exercises and follow progress over time.
-            </p>
-
-            <p class="tech-stack">HTML &middot; CSS &middot; JavaScript &middot; Local Storage</p>
-
-            <ul class="project-highlights">
-              <li>Built interactive forms for logging workouts and exercises</li>
-              <li>Stored and displayed data dynamically using JavaScript in the browser</li>
-              <li>Designed a clean and simple user flow for repeated daily use</li>
-              <li>Created responsive layouts for both mobile and desktop</li>
-            </ul>
-
-            <div class="project-links">
-              <a href="https://climbing-training-log.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Demo</a>
-              <a href="https://github.com/blaisepalombo/climbing-training-log" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-            </div>
-            <p class="demo-note">The free Render demo may take about a minute to load.</p>
-          </div>
-        </article>
-
-        <!-- UX PROJECT -->
-        <article class="project-showcase" id="ux-project">
-          <div class="project-image">
-            <img src="images/ux-research-project.png" alt="UX Research project screenshot" />
-          </div>
-
-          <div class="project-details">
-            <p class="project-tag">UX Research &middot; Design Thinking</p>
-            <h2>UX Research Case Study</h2>
-
-            <p class="project-summary">
-              The case study turns user research into clear patterns, focused design
-              recommendations, and practical wireframes.
-            </p>
-
-            <p class="tech-stack">User Research &middot; Analysis &middot; Wireframing &middot; Figma</p>
-
-            <ul class="project-highlights">
-              <li>Conducted research to identify user pain points</li>
-              <li>Translated findings into clear design recommendations</li>
-              <li>Created wireframes based on research insights</li>
-              <li>Presented results in a structured case study format</li>
-            </ul>
-
-            <div class="project-links">
-              <a href="https://www.figma.com/make/8U13XMaxHq01uLo4IIDGnf/Portfoliate?p=f&amp;t=d5EnJdUaPK9WTbl1-0&amp;fullscreen=1" target="_blank" class="btn btn-primary">Prototype</a>
-              <a href="https://drive.google.com/file/d/1AZlf80dYPW0GA_Mr9BlaWJ34dMQs1SRt/view" target="_blank" class="btn btn-secondary">Report</a>
-              <a href="https://www.figma.com/board/uTu2VEiQJFSeO8FN8wuODs/FIGJAM-Blueprint-for-project?t=ZoYMgsJYooc1fej5-1" target="_blank" class="btn btn-secondary">Figma Timeline</a>
+              <a href="https://github.com/blaisepalombo/cs2-desk-stats" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
             </div>
           </div>
         </article>
 
+      </div>
+    </section>
+
+    <section class="section-padding earlier-work">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Earlier Work</p>
+          <h2>School projects</h2>
+        </div>
+        <ul class="earlier-list">
+          <li>
+            <a href="https://github.com/blaisepalombo/CSE340_FINAL_PROJECT" target="_blank" rel="noopener noreferrer">Vintage Car Restoration Hub</a>
+            <span>Node.js, Express, PostgreSQL and EJS with role-based accounts</span>
+          </li>
+          <li>
+            <a href="https://github.com/blaisepalombo/climbing-training-log" target="_blank" rel="noopener noreferrer">Climbing Training Log</a>
+            <span>Responsive HTML, CSS and JavaScript workout log</span>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
@@ -251,8 +215,8 @@
     <div class="container footer-content">
       <p>&copy; 2026 Blaise Palombo</p>
       <div class="footer-links">
-        <a href="https://github.com/blaisepalombo" target="_blank">GitHub</a>
-        <a href="https://www.linkedin.com/in/blaise-palombo-29345a337" target="_blank">LinkedIn</a>
+        <a href="https://github.com/blaisepalombo" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/blaise-palombo-29345a337" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
     </div>
   </footer>
